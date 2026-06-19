@@ -1,0 +1,34 @@
+# Simulation
+*.vcd
+*.wlf
+*.log
+*.jou
+*.str
+
+# Icarus
+*.vvp
+smart_home_sim
+
+# Vivado
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+.srcs/
+.Xil/
+
+*.xpr
+
+# Yosys
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/

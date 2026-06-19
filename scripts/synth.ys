@@ -1,0 +1,27 @@
+read_verilog rtl/clk_en.v
+read_verilog rtl/debounce.v
+read_verilog rtl/pwm8.v
+read_verilog rtl/scenes.v
+read_verilog rtl/scheduler.v
+
+read_verilog -sv rtl/ctrl_fsm.sv
+read_verilog -sv rtl/uart_rx.sv
+read_verilog -sv rtl/uart_tx.sv
+read_verilog -sv rtl/proto_parser.sv
+read_verilog -sv rtl/smart_home_top.sv
+
+hierarchy -top smart_home_top
+
+proc
+
+opt
+
+fsm
+
+memory
+
+opt
+
+stat
+
+write_json build/smart_home.json
